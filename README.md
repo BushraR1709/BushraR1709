@@ -3,7 +3,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Bushra+Rahman;Aspiring+AI+Engineer;Data+Science+Enthusiast;Exploring+Generative+AI+%26+LLMs;Building+Intelligent+Systems" alt="Typing SVG" />
 </h1>
 
-<h3 align="center">🚀 Aspiring AI Engineer & Data Scientist | MCA Student at IIT Patna | India</h3>
+<h3 align="center">🚀 Aspiring AI Engineer & Data Scientist | MCA Student at IIT Patna | Hyderabad, Telangana, India</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=BushraR1709&label=Profile%20views&color=0e75b6&style=flat" alt="BushraR1709" />
@@ -27,7 +27,7 @@
 - 📚 Currently strengthening my knowledge through **Full Stack Data Science** learning.
 - 🏆 Completed Infosys Springboard's 8-week **Pragati: Path to Future AI EMPOW(H)ER** program.
 - 📫 Reach me at: **bushrarahman2828@gmail.com**
-- 📍 Based in **India**
+- 📍 Based in **Hyderabad, Telangana, India**
 
 ---
 
@@ -204,12 +204,5 @@ ai_stack = {
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
 
-
-<p align="center">
-  <i>"Every expert was once a beginner. Every intelligent system starts with an idea."</i><br/>
-  <b>— Bushra Rahman</b>
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
